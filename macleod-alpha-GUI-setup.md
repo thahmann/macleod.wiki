@@ -15,7 +15,7 @@ For the alpha GUI, the scripts appear to run on Python 2.7+.
 ```bash
 chmod +x macleod
 ```
-5. Check your Python version (should be python 2.7+)
+5. Check your Python version (should be Python 2.7+)
 ```bash
 python --version
 ```
@@ -41,7 +41,11 @@ python gui/gui_alpha.py
 ```
 9. Open a clif file and see if it parses the imports correctly - if doing nested imports, your file directory in macleod\_mac.conf must be accurate otherwise you will get errors
 
-10. Click buttons to do desired translations or run a consistency check.  Translations will go into the /generated and /conversions file of wherever you store your ontologies (in this case, mine go to the [colore](http://colore.oor.net) repository)
+10. Click buttons to do desired translations or run a consistency check.
+
+11.  Translations will go into the /generated and /conversions file of wherever you store your ontologies (in this case, mine go to the [colore](http://colore.oor.net) repository).
+
+12.  Proofs and model output will be in the /output folder.
 
 Note:
 -----
