@@ -13,9 +13,9 @@ For the alpha GUI, the scripts appear to run on Python 2.7+.
 3. Create provers/ folder with the corresponding LADR, Vampire, and Paradox binaries.
 4. Give macleod folder executable permission (just in case OS-level permission errors show up):
 ```bash
-chmod +x macleod_py2
+chmod +x macleod
 ```
-5. Check your {ython version (should be python 2.7+)
+5. Check your Python version (should be python 2.7+)
 ```bash
 python --version
 ```
