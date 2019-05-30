@@ -54,3 +54,4 @@ python3 gui/gui_beta/gui_main.py
 
 13. Translations will go into the /generated and /conversions file of wherever you store your ontologies (in this case, mine go to the [colore](http://colore.oor.net) repository)
 
+14.  Proofs and model output will be in the /output folder.
