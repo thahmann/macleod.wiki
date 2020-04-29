@@ -1,4 +1,4 @@
-Macleod (Alpha GUI setup / Python2 Version)
+Macleod (Python2 / Alpha Version)
 ===========================================
 
 Software Environment:
