@@ -47,6 +47,24 @@ python gui/gui_alpha.py
 
 12.  Proofs and model output will be in the /output folder.
 
+
+Consistency Check:
+------------------
+* ladr consistency check appears to work
+![consistency](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2018-04-04_11-25-39.jpg)
+* **vampire has been disabled** in the provers section of macleod\_mac.conf because it throws an OS-level error with python and it causes macleod to hang (will look at this later but it might also be because the vampire_mac binaries are too old)
+
+Translations:
+-------------
+Tested and confirmed to work for:
+* CLIF to Prover9 translation
+* CLIF to TPTP translation
+
+Translations will go into the /generated and /conversions file of wherever you store your ontologies.
+(In this case, mine go to the [colore](http://colore.oor.net) repository on my mac)
+
+![tptp](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2018-04-04_12-15-30.jpg)
+
 Note:
 -----
 The Alpha GUI does hang for a little bit if working with big files with many nested imports.
