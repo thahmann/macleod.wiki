@@ -1,13 +1,19 @@
 Macleod (Alpha GUI setup / Python2 Version)
 ===========================================
 
-These instructions were written with macOS in mind.  For Windows, make sure to install:
+Software Environment:
+---------------------
+These instructions are intended to be used with the following setup:
+- Mac OSX 10.10+ (Yosemite and beyond)
+- Python 2.7
+
+For Windows, make sure to install:
 * pywin32 https://github.com/mhammond/pywin32/releases
 * wmi http://timgolden.me.uk/python/wmi/index.html
 
 Installation:
 -------------
-For the alpha GUI, the scripts appear to run on Python 2.7+.
+For the Alpha GUI, the scripts appear to run on Python 2.7+.
 1. Clone repo or download zip from GitHub.
 2. Change file paths in macleod\_mac.conf (see conf/ folder)
 3. Create provers/ folder with the corresponding LADR, Vampire, and Paradox binaries.
