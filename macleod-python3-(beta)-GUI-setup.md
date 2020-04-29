@@ -1,7 +1,13 @@
-Macleod (Beta GUI setup / Python3 Version)
+Macleod (Python3 / Beta Version)
 ===========================================
 
-These instructions were written with macOS in mind.  For Windows, make sure to install:
+Software Environment:
+---------------------
+These instructions are intended to be used with the following setup:
+- Mac OSX 10.10+ (Yosemite and beyond)
+- Python 2.7
+
+For Windows, make sure to install:
 * pywin32 https://github.com/mhammond/pywin32/releases
 * wmi http://timgolden.me.uk/python/wmi/index.html
 
