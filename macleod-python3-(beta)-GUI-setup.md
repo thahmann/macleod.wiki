@@ -51,13 +51,38 @@ cd macleod
 python3 gui/gui_beta/gui_main.py
 ```
 9. Open a clif file from the directory on the left hand side.
+![gui](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-04-29_20-57-43.jpg)
 
 10. To see if it parses the imports correctly, click on **Parse (w/ Imports)** - if doing nested imports, your file directory in macleod\_mac.conf must be accurate otherwise you will get errors
+![gui2](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-04-29_20-58-58.jpg)
 
 11. To do a translation from CLIF to LADR or CLIF to TPTP, click on the **Check Consistency** button.
+![gui2](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-04-29_20-59-30.jpg)
 
 12. Open the Terminal/Command Prompt to check the output of the translation and the consistency check.  Each prover has their own output status code and macleod will tell you whether a proof or model was generated.
+![consistency](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-04-29_21-00-21.jpg)
 
 13. Translations will go into the /generated and /conversions file of wherever you store your ontologies (in this case, mine go to the [colore](http://colore.oor.net) repository)
 
 14.  Proofs and model output will be in the /output folder.
+
+Consistency Check:
+------------------
+* LADR and Paradox consistency check appears to work
+![consistency](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2018-04-04_11-25-39.jpg)
+* Vampire may throw OS-level thread errors.  It's probably better to build the vampire binary from [https://github.com/vprover/vampire](https://github.com/vprover/vampire) and call it in a separate terminal.
+
+Translations:
+-------------
+Tested and confirmed to work for:
+* CLIF to Prover9 translation
+* CLIF to TPTP translation
+
+Translations will go into the /generated and /conversions file of wherever you store your ontologies.
+(In this case, mine go to the [colore](http://colore.oor.net) repository on my mac)
+
+![tptp](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-04-29_20-57-43.jpg)
+
+Note:
+-----
+Newer versions of the Common Logic Interchange Format (CLIF) grammar/standard will break all functionality! e.g., the `cl:text` and `cl:outdiscourse` tags will cause errors in all the scripts.  The macleod parser will need to be fixed to handle these CLIF changes.
