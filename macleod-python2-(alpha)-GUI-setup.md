@@ -14,7 +14,7 @@ For Windows, make sure to install:
 Installation:
 -------------
 For the Alpha GUI, the scripts appear to run on Python 2.7+.
-1. Clone repo or download zip from GitHub.
+1. Clone repo or download zip from GitHub from the April 2016 commit ([https://github.com/thahmann/macleod/tree/fa5c900afdb46b34be85865b07ad68b0a520d09b](https://github.com/thahmann/macleod/tree/fa5c900afdb46b34be85865b07ad68b0a520d09b)).
 2. Change file paths in macleod\_mac.conf (see conf/ folder)
 3. Create provers/ folder with the corresponding LADR, Vampire, and Paradox binaries.
 4. Give macleod folder executable permission (just in case OS-level permission errors show up):
