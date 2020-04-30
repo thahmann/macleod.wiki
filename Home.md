@@ -5,4 +5,4 @@ Installation Instructions
 
 Problems?
 ---------
-Log an issue on the GitHub repo
+Log an [issue](https://github.com/thahmann/macleod/issues) on the GitHub repo.
