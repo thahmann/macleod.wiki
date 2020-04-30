@@ -71,7 +71,7 @@ python3 gui/gui_beta/gui_main.py
 Consistency Check:
 ------------------
 * LADR and Paradox consistency check work.  Set the provers and model finders in macleod\_mac.conf.
-* Vampire may throw OS-level threading errors.  It's probably better to build the vampire binary from [https://github.com/vprover/vampire](https://github.com/vprover/vampire) and call it in a separate terminal.
+* Vampire may throw OS-level threading errors on Mac. It's probably better to build the vampire binary from [https://github.com/vprover/vampire](https://github.com/vprover/vampire) and call it in a separate terminal.  I do not have a Windows or Linux machine to test, but YMMV (your mileage may vary.
 
 Translations:
 -------------
