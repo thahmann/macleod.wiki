@@ -60,6 +60,12 @@ python gui/gui_alpha.py
 
 13.  Proofs and model output will be in the /output folder.
 
+Import Diagram of CLIF Files:
+-----------------------------
+Macleod Alpha GUI will automatically show the import diagram of the CLIF file you've just opened.  You do not need to click any buttons to get this diagram to appear.
+
+![imports](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-04-30_12-56-27.jpg)
+
 
 Consistency Check:
 ------------------
