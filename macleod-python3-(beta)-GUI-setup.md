@@ -55,7 +55,7 @@ python3 gui/gui_beta/gui_main.py
 9. Open a clif file from the directory on the left hand side.
 ![gui](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-04-29_20-57-43.jpg)
 
-10. To see if it parses the imports correctly, click on **Parse (w/ Imports)** - if doing nested imports, your file directory in macleod\_mac.conf must be accurate otherwise you will get errors
+10. To see if it parses the imports correctly, click on **Parse (w/ Imports)** - if doing nested imports, your file directory in macleod\_mac.conf must be accurate otherwise you will get errors.
 ![gui2](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-04-29_20-58-58.jpg)
 
 11. To do a translation from CLIF to LADR or CLIF to TPTP, click on the **Check Consistency** button.
@@ -67,6 +67,13 @@ python3 gui/gui_beta/gui_main.py
 13. Translations will go into the /generated and /conversions file of wherever you store your ontologies (in this case, mine go to the [colore](http://colore.oor.net) repository)
 
 14.  Proofs and model output will be in the /output folder.
+
+Import Diagram of CLIF Files:
+-----------------------------
+Once you run the **Parse (w/ Imports)** option, you will be able to see the import structure of the CLIF file if there are import statements.
+
+![imports](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-04-30_12-49-20.jpg)
+
 
 Consistency Check:
 ------------------
