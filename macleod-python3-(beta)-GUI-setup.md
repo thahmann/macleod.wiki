@@ -5,13 +5,13 @@ Software Environment:
 ---------------------
 These instructions are intended to be used with the following setup:
 - Mac OSX 10.10+ (Yosemite and beyond)
-- Python 2.7
+- Python 3.7.2
 
 For Windows, make sure to install:
 * pywin32 https://github.com/mhammond/pywin32/releases
 * wmi http://timgolden.me.uk/python/wmi/index.html
 
-**NOTE: this version of macleod does not draw a diagram outlining the import structure of a hierarchy**
+**NOTE: this version of macleod DOES NOT draw a diagram outlining the import structure of a hierarchy**
 
 Installation:
 -------------
