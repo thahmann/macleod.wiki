@@ -63,9 +63,8 @@ python gui/gui_alpha.py
 
 Consistency Check:
 ------------------
-* LADR consistency check appears to work
-![consistency](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2018-04-04_11-25-39.jpg)
-* **vampire has been disabled** in the provers section of macleod\_mac.conf because it throws an OS-level error with python and it causes macleod to hang (will look at this later but it might also be because the vampire_mac binaries are too old)
+* LADR and Paradox consistency check work. Set the provers and model finders in macleod\_mac.conf.
+* Vampire may throw OS-level threading errors. It's probably better to build the vampire binary from [https://github.com/vprover/vampire](https://github.com/vprover/vampire) and call it in a separate terminal.
 
 Translations:
 -------------
@@ -73,10 +72,18 @@ Tested and confirmed to work for:
 * CLIF to Prover9 translation
 * CLIF to TPTP translation
 
-Translations will go into the /generated and /conversions file of wherever you store your ontologies.
-(In this case, mine go to the [colore](http://colore.oor.net) repository on my mac)
+Translations will go into the /conversions folder of the corresponding hierarchy.
+* .p9 is the translation of CLIF axioms into Prover9 syntax
+* .tptp is the translation of CLIF axioms into TPTP syntax (used for Paradox, Vampire)
+* .all.p9 and .all.tptp contain all of the CLIF axioms that were translated
 
-![tptp](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2018-04-04_12-15-30.jpg)
+Proofs and Models
+-----------------
+These output files will be found in the /output folder of the corresponding hierarchy.
+* .m4.out is a Mace4 output file
+* .par.out is a Paradox output file
+* .p9.out is a Prover9 output file
+* .vam.out is a Vampire output file
 
 Note:
 -----
