@@ -79,8 +79,24 @@ Tested and confirmed to work for:
 * CLIF to Prover9 translation
 * CLIF to TPTP translation
 
-Translations will go into the /generated and /conversions file of wherever you store your ontologies.
-(In this case, mine go to the [colore](http://colore.oor.net) repository on my mac)
+Translations will go into the /conversions folder of the corresponding hierarchy.
+* .p9 is the translation of CLIF axioms into Prover9 syntax
+* .tptp is the translation of CLIF axioms into TPTP syntax (used for Paradox, Vampire)
+* .all.p9 and .all.tptp contain _all_ of the CLIF axioms that were translated
+
+![translation](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-04-29_21-57-06.jpg)
+
+
+Proofs and Models
+-----------------
+These output files will be found in the /output folder of the corresponding hierarchy.
+* .m4.out is a Mace4 output file
+* .par.out is a Paradox output file
+* .p9.out is a Prover9 output file
+* .vam.out is a Vampire output file
+
+![output](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-04-29_21-54-45.jpg)
+
 
 Note:
 -----
