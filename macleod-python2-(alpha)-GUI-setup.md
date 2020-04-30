@@ -45,18 +45,25 @@ ls
 cd macleod
 python gui/gui_alpha.py
 ```
-9. Open a clif file and see if it parses the imports correctly - if doing nested imports, your file directory in macleod\_mac.conf must be accurate otherwise you will get errors
+9. Open a clif file and see if it parses the imports correctly - if doing nested imports, your file directory in macleod\_mac.conf must be accurate otherwise you will get errors.  In this example, I am opening the related.clif file in the kinship hierarchy ([http://colore.oor.net/kinship/related.clif](http://colore.oor.net/kinship/related.clif)).
+![related](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-04-29_22-02-34.jpg)
 
 10. Click buttons to do desired translations or run a consistency check.
 
-11.  Translations will go into the /generated and /conversions file of wherever you store your ontologies (in this case, mine go to the [colore](http://colore.oor.net) repository).
+![buttons](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-04-29_22-06-21.jpg)
 
-12.  Proofs and model output will be in the /output folder.
+11. Check the Terminal window and the GUI for results of the check.
+![consistency_check](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-04-29_22-05-49.jpg)
+
+
+12.  Translations will go into the /generated and /conversions file of wherever you store your ontologies (in this case, mine go to the [colore](http://colore.oor.net) repository).
+
+13.  Proofs and model output will be in the /output folder.
 
 
 Consistency Check:
 ------------------
-* ladr consistency check appears to work
+* LADR consistency check appears to work
 ![consistency](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2018-04-04_11-25-39.jpg)
 * **vampire has been disabled** in the provers section of macleod\_mac.conf because it throws an OS-level error with python and it causes macleod to hang (will look at this later but it might also be because the vampire_mac binaries are too old)
 
