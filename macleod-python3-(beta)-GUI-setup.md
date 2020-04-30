@@ -11,6 +11,8 @@ For Windows, make sure to install:
 * pywin32 https://github.com/mhammond/pywin32/releases
 * wmi http://timgolden.me.uk/python/wmi/index.html
 
+**NOTE: this version of macleod does not draw a diagram outlining the import structure of a hierarchy**
+
 Installation:
 -------------
 For the beta GUI, the scripts appear to run on Python 3.0+.
@@ -68,9 +70,8 @@ python3 gui/gui_beta/gui_main.py
 
 Consistency Check:
 ------------------
-* LADR and Paradox consistency check appears to work
-![consistency](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2018-04-04_11-25-39.jpg)
-* Vampire may throw OS-level thread errors.  It's probably better to build the vampire binary from [https://github.com/vprover/vampire](https://github.com/vprover/vampire) and call it in a separate terminal.
+* LADR and Paradox consistency check work.  Set the provers and model finders in macleod\_mac.conf.
+* Vampire may throw OS-level threading errors.  It's probably better to build the vampire binary from [https://github.com/vprover/vampire](https://github.com/vprover/vampire) and call it in a separate terminal.
 
 Translations:
 -------------
@@ -80,8 +81,6 @@ Tested and confirmed to work for:
 
 Translations will go into the /generated and /conversions file of wherever you store your ontologies.
 (In this case, mine go to the [colore](http://colore.oor.net) repository on my mac)
-
-![tptp](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-04-29_20-57-43.jpg)
 
 Note:
 -----
