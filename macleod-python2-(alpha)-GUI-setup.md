@@ -70,7 +70,7 @@ Macleod Alpha GUI will automatically show the import diagram of the CLIF file yo
 Consistency Check:
 ------------------
 * LADR and Paradox consistency check work. Set the provers and model finders in macleod\_mac.conf.
-* Vampire may throw OS-level threading errors on Mac. It's probably better to build the vampire binary from [https://github.com/vprover/vampire](https://github.com/vprover/vampire) and call it in a separate terminal.  I do not have a Windows or Linux machine to test, but YMMV (your mileage may vary.
+* Vampire may throw OS-level threading errors on Mac. It's probably better to build the vampire binary from [https://github.com/vprover/vampire](https://github.com/vprover/vampire) and call it in a separate terminal.  I do not have a Windows or Linux machine to test, but YMMV (your mileage may vary).
 
 Translations:
 -------------
