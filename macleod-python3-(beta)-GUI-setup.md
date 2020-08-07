@@ -20,34 +20,35 @@ For the beta GUI, the scripts appear to run on Python 3.0+.
 You will need to set up the following directories (examples are from Carmen's Mac):
 1.  Local copy of the COLORE repository: https://github.com/gruninger/colore/tree/master/ontologies
 
-    `/Users/cchui/Documents/GitHub/colore/ontologies`
+    File path on Mac: `/Users/cchui/Documents/GitHub/colore/ontologies`
 
 2. Local copy of the macleod repository: https://github.com/thahmann/macleod
 
-    `/Users/cchui/Documents/GitHub/macleod`
+    File path on Mac: `/Users/cchui/Documents/GitHub/macleod`
 
 It is easiest to just clone the repositories for COLORE and macleod if you already use the GitHub desktop app.
 
 Setting Up Configuration Files & Reasoners:
 -------------------------------------------
 
-1. **Create a new folder** in your home directory on macOS called _macleod_ to store the macleod configuration files and log file, along with any theorem provers.  This file path is hardcoded in the macleod Python scripts, so you must create this macleod folder.
+1. **Create a new folder** in your home directory on macOS called _macleod_ to store the macleod configuration files and log file, along with any theorem provers.  This file path is hardcoded in the macleod Python scripts, so you must create this folder to set up the configuration files in the steps that follow.
 
-    `/Users/cchui/macleod/`
+    File path on Mac: `/Users/cchui/macleod/`
 
 2. **Create a new folder** called _reasoners_.  You will store the theorem prover and model finder binaries inside this directory.
+
+    File path on Mac: `/Users/cchui/macleod/reasoners`
 
 3.  Download the following zip file ([http://stl.mie.utoronto.ca/macleod_mac_reasoners.zip](http://stl.mie.utoronto.ca/macleod_mac_reasoners.zip)) containing the binaries, unzip the zip, and place the files inside the `reasoners` folder.  You should be able to see the binaries for: Prover9/Mace4 (also known as LADR), Vampire, and Paradox.
 
 ![reasoners](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-08-06_19-16-28.jpg)
 
-
-4.  In the `/GitHub/macleod/conf` directory, copy the contents from the `conf` folder into `/Users/[your username]/macleod/`.  You will need to change the contents inside two files: `logging.conf` and `macleod\_mac.conf`.
+4.  In the `/GitHub/macleod/conf` directory, copy the contents from the `conf` folder into `/Users/[your username]/macleod/`.  You will need to change the contents inside two files: `logging.conf` and `macleod_mac.conf`.
 
 3.  In `macleod_mac.conf`, modify the highlighted lines with the corresponding paths to your local COLORE repository and the reasoners.
 
-![mac_conf](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-08-06_19-29-05.jpg)
-![mac_conf](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-08-06_19-30-30.jpg)
+![mac_conf1](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-08-06_19-29-05.jpg)
+![mac_conf2](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-08-06_19-30-30.jpg)
 
 4. Similarly, you want to change the following line in `logging.conf` with the path to where you want to store your log files.  In my case, I created a new folder called `log` and the log file is stored in `macleod.log`.
 
@@ -75,6 +76,8 @@ cd Documents\GitHub
 ```bash
 chmod +x macleod
 ```
+(Terminal will not provide any feedback when you run this command.)
+
 5. Check your Python version (should be Python 3.0+)
 ```bash
 python --version
@@ -89,36 +92,48 @@ sudo pip install texttable==1.6.1
 sudo pip install owlready==0.3.1
 sudo pip install PyQt5==5.10
 ```
-7. add src/ and task/ folders to PYTHONPATH variable on your machine
+7. Add the `bin/` and `macleod/` folders to the `PYTHONPATH` variable on your machine.
 ```bash
 echo $PYTHONPATH
-export PYTHONPATH=/path/to/macleod/src:/path/to/macleod/tasks:$PYTHONPATH
+export PYTHONPATH=/path/to/macleod/bin:/path/to/macleod/macleod:$PYTHONPATH
 ```
-If you want to add this to the PYTHONPATH **permanently**, you will need to modify ~/.bash\_profile by appending this at the end of the file (located in home directory; e.g., /Users/cchui/ - this is a hidden file, make sure you enabled viewing hidden files in Finder)
+For example, on my computer, I would enter the following:
 ```bash
-export PYTHONPATH=/path/to/macleod/src:/path/to/macleod/tasks:$PYTHONPATH
+echo $PYTHONPATH
+export PYTHONPATH=/Users/cchui/Documents/GitHub/macleod/bin:/Users/cchui/Documents/GitHub/macleod/macleod:$PYTHONPATH
 ```
-8. Navigate to Macleod GUI folder and run the Beta GUI script:
+If you want to add this to the PYTHONPATH **permanently**, you will need to modify ~/.bash\_profile by appending this at the end of the file (located in home directory; e.g., /Users/cchui/ - if you want to find this file using Finder, [make sure you've enabled viewing hidden files in macOS Finder](https://www.macworld.co.uk/how-to/mac-software/show-hidden-files-mac-3520878/).)
+
+![bashprofile](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-08-06_21-21-00.jpg)
+
+Alternatively, you can just do this in `Terminal.app`:
 ```bash
-ls
-cd macleod
+cd /Users/cchui
+nano .bash_profile
+export PYTHONPATH=/Users/cchui/Documents/GitHub/macleod/bin:/Users/cchui/Documents/GitHub/macleod/macleod:$PYTHONPATH
+```
+8. Making sure you're inside the Github macleod folder, navigate to Macleod GUI folder and run the Beta GUI script:
+```bash
+cd /Users/cchui/Documents/GitHub/macleod/macleod
 python3 gui/gui_beta/gui_main.py
 ```
-9. Open a clif file from the directory on the left hand side.
+9. If you've configured the `macleod_mac.conf` file properly, you should see the listing of COLORE ontologies on the left hand navigation bar.  Open a CLIF file by double-clicking it.
 ![gui](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-04-29_20-57-43.jpg)
 
-10. To see if it parses the imports correctly, click on **Parse (w/ Imports)** - if doing nested imports, your file directory in macleod\_mac.conf must be accurate otherwise you will get errors.
+10. To see if it parses the imports correctly, click on **Parse (w/ Imports)** - if doing nested imports, make sure your COLORE directory path is correct in `macleod_mac.conf`; otherwise, you will get errors during parsing.
 ![gui2](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-04-29_20-58-58.jpg)
 
-11. To do a translation from CLIF to LADR or CLIF to TPTP, click on the **Check Consistency** button.
+11. To do a translation from CLIF to LADR (Prover9/Mace4 syntax) or CLIF to TPTP, click on the **Check Consistency** button.
 ![gui2](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-04-29_20-59-30.jpg)
 
 12. Open the Terminal/Command Prompt to check the output of the translation and the consistency check.  Each prover has their own output status code and macleod will tell you whether a proof or model was generated.
 ![consistency](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-04-29_21-00-21.jpg)
 
-13. Translations will go into the /generated and /conversions file of wherever you store your ontologies (in this case, mine go to the [colore](http://colore.oor.net) repository)
+13. Translations will go into the `/generated` and `/conversions` folder of the ontology folder containing the CLIF file.
 
-14.  Proofs and model output will be in the /output folder.
+14.  When you run the translation, the CLIF file will also be parsed through the designated theorem prover, so proofs and model output(s) will be in the `/output` folder.
+
+![outputfiles](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-08-06_21-28-06.jpg)
 
 Import Diagram of CLIF Files:
 -----------------------------
@@ -129,8 +144,8 @@ Once you run the **Parse (w/ Imports)** option, you will be able to see the impo
 
 Consistency Check:
 ------------------
-* LADR and Paradox consistency check work.  Set the provers and model finders in macleod\_mac.conf.
-* Vampire may throw OS-level threading errors on Mac. It's probably better to build the vampire binary from [https://github.com/vprover/vampire](https://github.com/vprover/vampire) and call it in a separate terminal.  I do not have a Windows or Linux machine to test, but YMMV (your mileage may vary).
+* LADR and Paradox consistency check work.  Set the provers and model finders in `macleod_mac.conf`.
+* Vampire may throw OS-level threading errors on Mac. It's probably better to build/compile the Vampire binary from [https://github.com/vprover/vampire](https://github.com/vprover/vampire) and call it in a separate terminal.  I do not have a Windows or Linux machine to test, but YMMV (your mileage may vary).
 
 Translations:
 -------------
@@ -139,9 +154,9 @@ Tested and confirmed to work for:
 * CLIF to TPTP translation
 
 Translations will go into the /conversions folder of the corresponding hierarchy.
-* .p9 is the translation of CLIF axioms into Prover9 syntax
-* .tptp is the translation of CLIF axioms into TPTP syntax (used for Paradox, Vampire)
-* .all.p9 and .all.tptp contain _all_ of the CLIF axioms that were translated
+* `.p9` is the translation of CLIF axioms into Prover9 syntax
+* `.tptp` is the translation of CLIF axioms into TPTP syntax (used for Paradox, Vampire)
+* `.all.p9` and `.all.tptp` contain _all_ of the CLIF axioms that were translated
 
 ![translation](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-04-29_21-57-06.jpg)
 
@@ -149,10 +164,10 @@ Translations will go into the /conversions folder of the corresponding hierarchy
 Proofs and Models
 -----------------
 These output files will be found in the /output folder of the corresponding hierarchy.
-* .m4.out is a Mace4 output file
-* .par.out is a Paradox output file
-* .p9.out is a Prover9 output file
-* .vam.out is a Vampire output file
+* `.m4.out` is a Mace4 output file
+* `.par.out` is a Paradox output file
+* `.p9.out` is a Prover9 output file
+* `.vam.out` is a Vampire output file
 
 ![output](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-04-29_21-54-45.jpg)
 
