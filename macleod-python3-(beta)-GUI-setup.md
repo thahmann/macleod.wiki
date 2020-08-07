@@ -13,12 +13,64 @@ For Windows, make sure to install:
 
 **NOTE: this version of macleod DOES NOT draw a diagram outlining the import structure of a hierarchy**
 
-Installation:
--------------
+Cloning Repositories:
+---------------------
 For the beta GUI, the scripts appear to run on Python 3.0+.
-1. Clone repo or download zip from GitHub.
-2. Change file paths in macleod\_mac.conf (see conf/ folder)
-3. Create provers/ folder with the corresponding LADR, Vampire, and Paradox binaries.
+
+You will need to set up the following directories (examples are from Carmen's Mac):
+1.  Local copy of the COLORE repository: https://github.com/gruninger/colore/tree/master/ontologies
+
+    `/Users/cchui/Documents/GitHub/colore/ontologies`
+
+2. Local copy of the macleod repository: https://github.com/thahmann/macleod
+
+    `/Users/cchui/Documents/GitHub/macleod`
+
+It is easiest to just clone the repositories for COLORE and macleod if you already use the GitHub desktop app.
+
+Setting Up Configuration Files & Reasoners:
+-------------------------------------------
+
+1. **Create a new folder** in your home directory on macOS called _macleod_ to store the macleod configuration files and log file, along with any theorem provers.  This file path is hardcoded in the macleod Python scripts, so you must create this macleod folder.
+
+    `/Users/cchui/macleod/`
+
+2. **Create a new folder** called _reasoners_.  You will store the theorem prover and model finder binaries inside this directory.
+
+3.  Download the following zip file ([http://stl.mie.utoronto.ca/macleod_mac_reasoners.zip](http://stl.mie.utoronto.ca/macleod_mac_reasoners.zip)) containing the binaries, unzip the zip, and place the files inside the `reasoners` folder.  You should be able to see the binaries for: Prover9/Mace4 (also known as LADR), Vampire, and Paradox.
+
+![reasoners](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-08-06_19-16-28.jpg)
+
+
+4.  In the `/GitHub/macleod/conf` directory, copy the contents from the `conf` folder into `/Users/[your username]/macleod/`.  You will need to change the contents inside two files: `logging.conf` and `macleod\_mac.conf`.
+
+3.  In `macleod_mac.conf`, modify the highlighted lines with the corresponding paths to your local COLORE repository and the reasoners.
+
+![mac_conf](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-08-06_19-29-05.jpg)
+![mac_conf](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-08-06_19-30-30.jpg)
+
+4. Similarly, you want to change the following line in `logging.conf` with the path to where you want to store your log files.  In my case, I created a new folder called `log` and the log file is stored in `macleod.log`.
+
+![log](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-08-06_21-04-10.jpg)
+
+5.  Your home `macleod` folder should look like this.
+
+![macleod_folder](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-08-06_19-15-46.jpg)
+
+
+Setting Up Macleod Python Scripts:
+----------------------------------
+
+1. Open Terminal.app on your Mac.
+
+2. Navigate to your GitHub folder.
+```bash
+cd Documents\GitHub
+```
+
+3. You should be inside the following path:
+`/Users/[your username]/Documents/GitHub`
+
 4. Give macleod folder executable permission (just in case OS-level permission errors show up):
 ```bash
 chmod +x macleod
@@ -27,7 +79,7 @@ chmod +x macleod
 ```bash
 python --version
 ```
-6. Install the following dependencies (rename to pip3 if you also have Python2 installed).  The dependencies versions are import if you are running Macleod on macOS 10.10 (Yosemite) as the binaries for version 5.10 or higher for PyQt5 will not work on Yosemite.  These are just the minimum version numbers required to work on macOS 10.10 (see https://github.com/thahmann/macleod/issues/33#issuecomment-496762466).
+6. Install the following dependencies (rename to pip3 if you also have Python2 installed).  The dependencies versions are important if you are running Macleod on macOS 10.10 (Yosemite) as the binaries for version 5.10 or higher for PyQt5 will not work on OS X Yosemite.  These are just the minimum version numbers required to work on macOS 10.10 (see https://github.com/thahmann/macleod/issues/33#issuecomment-496762466).
 ```bash
 sudo easy_install pip3==19.0.2
 sudo pip install ply==3.11
