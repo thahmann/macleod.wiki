@@ -135,6 +135,8 @@ python3 gui/gui_beta/gui_main.py
 
 ![outputfiles](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-08-06_21-28-06.jpg)
 
+15. If all else fails or the macleod GUI generates too many errors and does not parse the files, [use the scripts via Terminal/command-line](https://github.com/thahmann/macleod/wiki/Using-macleod-via-Command-Line).
+
 Import Diagram of CLIF Files:
 -----------------------------
 Once you run the **Parse (w/ Imports)** option, you will be able to see the import structure of the CLIF file if there are import statements.
@@ -153,7 +155,7 @@ Tested and confirmed to work for:
 * CLIF to Prover9 translation
 * CLIF to TPTP translation
 
-Translations will go into the /conversions folder of the corresponding hierarchy.
+Translations will go into the `/conversions` folder of the corresponding hierarchy.
 * `.p9` is the translation of CLIF axioms into Prover9 syntax
 * `.tptp` is the translation of CLIF axioms into TPTP syntax (used for Paradox, Vampire)
 * `.all.p9` and `.all.tptp` contain _all_ of the CLIF axioms that were translated
@@ -163,7 +165,7 @@ Translations will go into the /conversions folder of the corresponding hierarchy
 
 Proofs and Models
 -----------------
-These output files will be found in the /output folder of the corresponding hierarchy.
+These output files will be found in the `/output` folder of the corresponding hierarchy.
 * `.m4.out` is a Mace4 output file
 * `.par.out` is a Paradox output file
 * `.p9.out` is a Prover9 output file
