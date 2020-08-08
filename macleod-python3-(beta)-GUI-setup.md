@@ -123,7 +123,7 @@ python3 gui/gui_beta/gui_main.py
 10. To see if it parses the imports correctly, click on **Parse (w/ Imports)** - if doing nested imports, make sure your COLORE directory path is correct in `macleod_mac.conf`; otherwise, you will get errors during parsing.
 ![gui2](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-04-29_20-58-58.jpg)
 
-11. To do a translation from CLIF to LADR (Prover9/Mace4 syntax) or CLIF to TPTP, click on the **Check Consistency** button.
+11. To do a translation from CLIF to LADR (Prover9/Mace4 syntax) or CLIF to TPTP, click on the **Check Consistency** button.  (Ignore the _Translate_ and _Consolidate_ menu options in the screenshot -- those do not work.)
 ![gui2](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-04-29_20-59-30.jpg)
 
 12. Open the Terminal/Command Prompt to check the output of the translation and the consistency check.  Each prover has their own output status code and macleod will tell you whether a proof or model was generated.
