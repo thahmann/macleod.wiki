@@ -110,8 +110,13 @@ Alternatively, you can just do this in `Terminal.app`:
 ```bash
 cd /Users/cchui
 nano .bash_profile
+```
+The file will be opened in the terminal.  Add this line to the file:
+```bash
 export PYTHONPATH=/Users/cchui/Documents/GitHub/macleod/bin:/Users/cchui/Documents/GitHub/macleod/macleod:$PYTHONPATH
 ```
+Press Ctrl+O to Write Out, hit Enter to save the changes, and then press Ctrl+X to exit the `nano` text editor.
+
 8. Making sure you're inside the Github macleod folder, navigate to Macleod GUI folder and run the Beta GUI script:
 ```bash
 cd /Users/cchui/Documents/GitHub/macleod/macleod
@@ -120,10 +125,10 @@ python3 gui/gui_beta/gui_main.py
 9. If you've configured the `macleod_mac.conf` file properly, you should see the listing of COLORE ontologies on the left hand navigation bar.  Open a CLIF file by double-clicking it.
 ![gui](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-04-29_20-57-43.jpg)
 
-10. To see if it parses the imports correctly, click on **Parse (w/ Imports)** - if doing nested imports, make sure your COLORE directory path is correct in `macleod_mac.conf`; otherwise, you will get errors during parsing.  (Ignore the _Translate_ and _Consolidate_ menu options in the screenshot -- those do not work.)
+10. To see if it parses the imports correctly, click on **Parse (w/ Imports)** - if doing nested imports, make sure your COLORE directory path is correct in `macleod_mac.conf`; otherwise, you will get errors during parsing.
 ![gui2](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-04-29_20-58-58.jpg)
 
-11. To do a translation from CLIF to LADR (Prover9/Mace4 syntax) or CLIF to TPTP, click on the **Check Consistency** button.  (Ignore the _Translate_ and _Consolidate_ menu options in the screenshot -- those do not work.)
+11. To do a translation from CLIF to LADR (Prover9/Mace4 syntax) or CLIF to TPTP, click on the **Check Consistency** button.
 ![gui2](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-04-29_20-59-30.jpg)
 
 12. Open the Terminal/Command Prompt to check the output of the translation and the consistency check.  Each prover has their own output status code and macleod will tell you whether a proof or model was generated.
