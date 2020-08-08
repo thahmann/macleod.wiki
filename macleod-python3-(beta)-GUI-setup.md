@@ -120,7 +120,7 @@ python3 gui/gui_beta/gui_main.py
 9. If you've configured the `macleod_mac.conf` file properly, you should see the listing of COLORE ontologies on the left hand navigation bar.  Open a CLIF file by double-clicking it.
 ![gui](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-04-29_20-57-43.jpg)
 
-10. To see if it parses the imports correctly, click on **Parse (w/ Imports)** - if doing nested imports, make sure your COLORE directory path is correct in `macleod_mac.conf`; otherwise, you will get errors during parsing.
+10. To see if it parses the imports correctly, click on **Parse (w/ Imports)** - if doing nested imports, make sure your COLORE directory path is correct in `macleod_mac.conf`; otherwise, you will get errors during parsing.  (Ignore the _Translate_ and _Consolidate_ menu options in the screenshot -- those do not work.)
 ![gui2](https://raw.githubusercontent.com/carmenchui/macleod_py2/master/doc/img/2020-04-29_20-58-58.jpg)
 
 11. To do a translation from CLIF to LADR (Prover9/Mace4 syntax) or CLIF to TPTP, click on the **Check Consistency** button.  (Ignore the _Translate_ and _Consolidate_ menu options in the screenshot -- those do not work.)
