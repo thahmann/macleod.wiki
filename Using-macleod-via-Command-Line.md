@@ -5,6 +5,7 @@ These instructions are intended to be used with the following setup:
 * Mac OSX 10.10+ (Yosemite and beyond)
 * Python 3.7.2
 
+**NOTE:** This set of instructions assumes you've already installed macleod.
 
 # Usage Instructions
 
